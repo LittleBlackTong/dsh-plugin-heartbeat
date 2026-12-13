@@ -2,6 +2,12 @@
 
 所有记录跟随 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/) 风格；版本号与 `package.json` 保持一致。
 
+## [0.8.2] - 2026-12-13
+
+### Fixed（DSH 0.3.0-rc.1 兼容）
+
+- **声明支持 DSH 0.3.0-rc.1**：`engines.dsh` 扩为 `^0.2.1-rc.5 || ^0.2.2-rc.2 || ^0.2.2-rc.5 || ^0.3.0-rc.1`。DSH 0.3.0-rc.1 的 `systemPrompt.context`、`skills.register`、`agents.list/get`、`slots.inject/register`、`locale.register` 签名均未变（已对照运行时契约核对），本版为声明修正，无需改代码。
+
 ## [0.8.1] - 2026-11-12
 
 ### Fixed（DSH 0.2.2-rc.2 兼容 + 配置健壮性）
